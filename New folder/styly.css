@@ -1,5 +1,0 @@
-body {background-color: SkyBlue;margin: 0}
-.policka {list-style: none;padding:0; display:flex; flex-wrap: wrap; gap:15px}
-.policka li{border: 2px solid #555; border-radius:8px ;padding:10px; background-color:white}
-.policka img {width: 200px;height: 200px}
-h1 {background-color: aqua}
